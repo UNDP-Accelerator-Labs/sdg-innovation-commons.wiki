@@ -1,0 +1,25 @@
+# Searching the SDG Commons
+
+The SDG Commons uses two different search methods.
+
+## Semantic search
+
+Under the hood, a Large Language Model (LLM) scores the documents in the database based on how close they are to the search term, even if they do not contain the words actually used in the search term itself. For example, if your search term is `machines for agriculture`, the SDG Commons could return documents that contain the words "farming tech", even if they do not have the words "machine" and "agriculture" in them. 
+
+* Access semantic search from the home tab, like this: `https://sdg-innovation-commons.org/search/all?search=machines+for+agriculture`. 
+
+* If you want to access only a particular type of document, use the tabs that appear just above the top search results. For example, a solutions-only search URL looks like this: `https://sdg-innovation-commons.org/search/solution?search=machines+for+agriculture&page=1`
+
+* Semantic search does not *select* documents; rather, it *ranks* them. Each search returns all documents in the database, ranked in terms of proximity to the search term. For this reason, **semantic search is not an appropriate tool to count documents in the database**. It cannot, by itself, answer questions such as "how many solutions have the Accelerator Labs mapped that involve machines for agriculture?". 
+
+## Textual search
+
+A  regular search that returns the documents that contain the exact words in the search term. 
+
+* Access textual search from the main menu at the top of the window:
+
+     * Solutions => `What we see`
+     * Experiments and action plans => `What we test`
+     * Blogs, publications, news, press releases about the Accelerator Labs from UNDP's websites => `What we learn`
+
+* A textual search for solutions only has URLs that look like this: `https://sdg-innovation-commons.org/see?search=machines+for+agriculture`
