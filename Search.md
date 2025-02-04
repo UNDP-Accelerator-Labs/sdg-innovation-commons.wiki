@@ -14,6 +14,8 @@ Under the hood, a Large Language Model (LLM) scores the documents in the databas
 
 ## Textual search
 
+**As of 2025-02-04 textual search is temporarily not implemented**.
+
 A  regular search that returns the documents that contain the exact words in the search term. 
 
 * Access textual search from the main menu at the top of the window:
