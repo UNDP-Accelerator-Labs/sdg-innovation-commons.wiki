@@ -12,6 +12,8 @@ Under the hood, a Large Language Model (LLM) scores the documents in the databas
 
 * Semantic search does not *select* documents; rather, it *ranks* them. Each search returns all documents in the database, ranked in terms of proximity to the search term. For this reason, **semantic search is not an appropriate tool to count documents in the database**. It cannot, by itself, answer questions such as "how many solutions have the Accelerator Labs mapped that involve machines for agriculture?". What it does best is answer questions of proximity. What are the documents in my database that most closely fit my query?
 
+* Long search strings (over one sentence) can result in the semantic search engine returning no results. If this happens, try shortening the search string.
+
 ## Textual search
 
 **As of 2025-02-04 textual search is temporarily not implemented**.
