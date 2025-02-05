@@ -10,7 +10,7 @@ Under the hood, a Large Language Model (LLM) scores the documents in the databas
 
 * If you want to access only a particular type of document, use the tabs that appear just above the top search results. For example, a solutions-only search URL looks like this: `https://sdg-innovation-commons.org/search/solution?search=machines+for+agriculture&page=1`
 
-* Semantic search does not *select* documents; rather, it *ranks* them. Each search returns all documents in the database, ranked in terms of proximity to the search term. For this reason, **semantic search is not an appropriate tool to count documents in the database**. It cannot, by itself, answer questions such as "how many solutions have the Accelerator Labs mapped that involve machines for agriculture?". 
+* Semantic search does not *select* documents; rather, it *ranks* them. Each search returns all documents in the database, ranked in terms of proximity to the search term. For this reason, **semantic search is not an appropriate tool to count documents in the database**. It cannot, by itself, answer questions such as "how many solutions have the Accelerator Labs mapped that involve machines for agriculture?". What it does best is answer questions of proximity. What are the documents in my database that most closely fit my query?
 
 ## Textual search
 
