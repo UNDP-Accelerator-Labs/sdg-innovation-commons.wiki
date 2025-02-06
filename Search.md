@@ -14,6 +14,8 @@ Under the hood, a Large Language Model (LLM) scores the documents in the databas
 
 * Long search strings (over one sentence) can result in the semantic search engine returning no results. If this happens, try shortening the search string.
 
+* The SDG Commons uses a semantic search algorithm that has a stochastic component. This means that running the same query twice will not necessarily yield identical results. 
+
 ## Textual search
 
 **As of 2025-02-04 textual search is temporarily not implemented**.
