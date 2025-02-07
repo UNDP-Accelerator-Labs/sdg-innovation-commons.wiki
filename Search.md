@@ -12,7 +12,7 @@ Under the hood, a Large Language Model (LLM) scores the documents in the databas
 
 * Semantic search does not *select* documents; rather, it *ranks* them. Each search returns all documents in the database, ranked in terms of proximity to the search term. For this reason, **semantic search is not an appropriate tool to count documents in the database**. It cannot, by itself, answer questions such as "how many solutions have the Accelerator Labs mapped that involve machines for agriculture?". What it does best is answer questions of proximity. What are the documents in my database that most closely fit my query?
 
-* Long search strings (over one sentence) can result in the semantic search engine returning no results. If this happens, try shortening the search string.
+* Long search strings (over one sentence) can result in long processing times (minutes), and even in the semantic search engine returning no results. If this happens, try shortening the search string.
 
 * The SDG Commons uses a semantic search algorithm that has a stochastic component. This means that running the same query twice will not necessarily yield identical results. 
 
