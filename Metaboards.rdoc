@@ -1,4 +1,4 @@
-**Metaboards** are curated, commented collections of boards with their own URL. They are useful to present and share not just a collection of notes, but a *narrative* on a particular set  of notes. With text in free form, images and links, the metaboard is a resource suitable for broader sharing. The boards included in each metaboard update as contributors add or remove notes, with no need to edit the metaboard itself unless the narrative changes.
+((*Metaboards*)) are curated, commented collections of boards with their own URL. They are useful to present and share not just a collection of notes, but a narrative on a particular set  of notes. With text in free form, images and links, the metaboard is a resource suitable for broader sharing. The boards included in each metaboard update as contributors add or remove notes, with no need to edit the metaboard itself unless the narrative changes.
 
 Metaboards are accessible from the main menu, under `Next practices` ([direct link](https://www.sdg-innovation-commons.org/next-practices)). An example of a metaboard is [here](https://www.sdg-innovation-commons.org/next-practices).
 
