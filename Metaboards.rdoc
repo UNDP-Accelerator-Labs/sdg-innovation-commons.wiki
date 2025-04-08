@@ -10,6 +10,26 @@ Technically, metaboards are typescript files that contain all the necessary data
 
 1. Metadata such as the metaboard's `title`, `description` and `creatorName`.
 2. A list of IDs of the `boards` to include in the metaboard.
-3. A list of `sections`. Each section can have type `txt` or `list`.
+3. A `sections` list containing the content. Content is arranged into items. Each item can have type `txt`, `list`, or `img`.
+
+    id: 'african-solutions-greentech',
+    title: 'Grassroots green innovation in Africa',
+    description: 'Research shows that most innovation [...]',
+    creatorName: 'Alberto Cottica',
+    mainImage: '/images/bg-ags.jpg',
+    sections: [
+       {
+          items: [
+             {
+                type: 'txt',
+                txt: 'Some text'
+                },
+             {
+                type: 'img',
+                src: 'images/bg-ags.jpg'
+                }
+             ]
+          }
+
 
 Simple HTML tags (but not Markdown ones) are supported in the `txt` and `list` sections.
