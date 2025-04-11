@@ -2,7 +2,7 @@
 
 The SDG Commons uses two different search methods.
 
-## Semantic search
+# Semantic search
 
 Under the hood, a Large Language Model (LLM) scores the documents in the database based on how close they are to the search term, even if they do not contain the words actually used in the search term itself. For example, if your search term is `machines for agriculture`, the SDG Commons could return documents that contain the words "farming tech", even if they do not have the words "machine" and "agriculture" in them. 
 
@@ -16,9 +16,9 @@ Under the hood, a Large Language Model (LLM) scores the documents in the databas
 
 * The SDG Commons uses a semantic search algorithm that has a stochastic component. This means that running the same query twice will not necessarily yield identical results. 
 
-## Textual search
+# Textual search
 
-**As of 2025-02-04 textual search is temporarily not implemented**.
+**As of 2025-02-04 textual search is temporarily not implemented in the SDG Commons itself. However, the legacy Accelerator Labs platforms, which interact with the same database, do have textual search**.
 
 A  regular search that returns the documents that contain the exact words in the search term. 
 
