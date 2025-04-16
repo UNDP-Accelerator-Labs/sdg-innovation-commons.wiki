@@ -11,15 +11,15 @@ Notes are the data proper of the SDG Commons. They come in four types:
 * **Solutions** document grassroots innovation found by the Labs "in the wild". They are inputted directly on the SDG platform by the Labs, based on interviews, websites, or direct observation.
 * **Blogs and publications** are articles, publication, press releases or web pages scraped from UNDP's corporate websites. These are the only notes that are added to the SDG Commons not directly by the Labs. 
 
-# Tags
+## Tags
 
 TODO
 
-# The Sustainable Development Goals
+## The Sustainable Development Goals
 
 TODO
 
-# Boards and metaboards
+## Boards and metaboards
 
 See the dedicated pages in this wiki. 
 
