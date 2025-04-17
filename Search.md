@@ -29,3 +29,7 @@ A  regular search that returns the documents that contain the exact words in the
      * Blogs, publications, news, press releases about the Accelerator Labs from UNDP's websites => `What we learn`
 
 * A textual search for solutions only has URLs that look like this: `https://sdg-innovation-commons.org/see?search=machines+for+agriculture`
+
+# Adding search results to a board
+
+The results of a search can be added to a board. See the page about Boards in this wiki.
