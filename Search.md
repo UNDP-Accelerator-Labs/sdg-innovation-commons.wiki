@@ -32,4 +32,8 @@ A  regular search that returns the documents that contain the exact words in the
 
 # Adding search results to a board
 
-The results of a search can be added to a board. See the page about Boards in this wiki.
+The results of a search can be added to a board. 
+
+* To add a **single note** to a board, click on the `Add to board` button on the note. A pop-window opens. Start typing the name of the board you want to contribute to, then select the board as appropriate, then click on the `Add to board` button. If you type something that does not correspond to the title of any board, a new board with the title you typed will be created, and the note added to it, when you click on the `Add to board` button.
+
+* To add **an entire page of search results** to a board, click on the `Options` button next to the search text box, then select `Add all to board`.
