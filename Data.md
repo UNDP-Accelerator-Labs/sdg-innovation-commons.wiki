@@ -17,7 +17,7 @@ TODO
 
 ## The Sustainable Development Goals
 
-TODO
+A special category of tags is the Sustainable Development Goals (SDG) associated to each Action Learning Plan, Experiment and Solution. For more information see the [SDGs official page](https://sdgs.un.org/goals). 
 
 ## Boards and metaboards
 
