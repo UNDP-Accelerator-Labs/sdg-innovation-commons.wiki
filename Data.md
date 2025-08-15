@@ -1,6 +1,6 @@
 # Data model
 
-The SDG Commons represents reality through  notes, tags, the Sustainable Development Goals, boards and metaboards.
+The SDG Commons represents reality through notes and their metadata; boards; and metaboards.
 
 ## Notes
 
@@ -11,13 +11,35 @@ Notes are the data proper of the SDG Commons. They come in four types:
 * **Solutions** document grassroots innovation found by the Labs "in the wild". They are inputted directly on the SDG platform by the Labs, based on interviews, websites, or direct observation.
 * **Blogs and publications** are articles, publication, press releases or web pages scraped from UNDP's corporate websites. These are the only notes that are added to the SDG Commons not directly by the Labs. 
 
-## Tags
+## Metadata
 
-TODO
+Notes come with metadata that depend on the type of notes. 
 
-## The Sustainable Development Goals
+### Countries
 
-A special category of tags is the Sustainable Development Goals (SDG) associated to each Action Learning Plan, Experiment and Solution. For more information see the [SDGs official page](https://sdgs.un.org/goals). 
+`Countries` is an array, as some notes might refer to multiple locations. It is available for notes of all types.
+
+The source for countries is the `Admin 0 - Countries` file in [Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/). Countries map to regions according to UNDP's classification: `https://geohub.data.undp.org/api`. (**To verify upon Jeremy's return**)
+
+
+### Sustainable Development Goals
+
+One or more `Sustainable Development Goals` (SDG) are associated to each Action Learning Plan, Experiment and Solution, but not to Blogs and publications. 
+
+For more information see the [SDGs official page](https://sdgs.un.org/goals). 
+
+### Thematic areas
+
+One or more `thematic areas`are associated to each Action Learning Plan, Experiment and Solution, but not to Blogs and publications. Thematic areas are element of a folksonomy: the creators of the notes enter them based on what they think others that might find the note useful might search for. 
+
+### Data sources
+
+Notes of types Action Learning Plan and Experiment come with a `datasources` array. The various data sources also constitute a folksonomy. 
+
+### Methods
+
+Notes of types Action Learning Plan and Experiment come with a `methods` array. The various methods also constitute a folksonomy.
+
 
 ## Boards and metaboards
 
