@@ -4,13 +4,15 @@ The SDG Commons uses two different search methods.
 
 # Semantic search
 
-Under the hood, a Large Language Model (LLM) scores the documents in the database based on how close they are to the search term, even if they do not contain the words actually used in the search term itself. For example, if your search term is `machines for agriculture`, the SDG Commons could return documents that contain the words "farming tech", even if they do not have the words "machine" and "agriculture" in them. 
+Semantic search is the default search methods of the SDG Commons. Under the hood, a Large Language Model (LLM) scores the documents in the database based on how close they are to the search term, even if they do not contain the words actually used in the search term itself. For example, if your search term is `machines for agriculture`, the SDG Commons could return documents that contain the words "farming tech", even if they do not have the words "machine" and "agriculture" in them. 
 
 * Access semantic search from the home tab, like this: `https://sdg-innovation-commons.org/search/all?search=machines+for+agriculture`. 
 
 * If you want to access only a particular type of document, use the tabs that appear just above the top search results. For example, a solutions-only search URL looks like this: `https://sdg-innovation-commons.org/search/solution?search=machines+for+agriculture&page=1`
 
-* Semantic search does not *select* documents; rather, it *ranks* them. Each search returns all documents in the database, ranked in terms of proximity to the search term. For this reason, **semantic search is not an appropriate tool to count documents in the database**. It cannot, by itself, answer questions such as "how many solutions have the Accelerator Labs mapped that involve machines for agriculture?". What it does best is answer questions of proximity. What are the documents in my database that most closely fit my query?
+* Semantic search does not *select* documents; rather, it *ranks* them. Each search returns all documents in the database, ranked in terms of proximity to the search term. For this reason, **semantic search is not an appropriate tool to count documents in the database**. It cannot, by itself, answer questions such as "how many solutions have the Accelerator Labs mapped that involve machines for agriculture?". What it does best is answer questions of proximity, like "what are the documents in my database that most closely fit my query?". 
+
+* For this reason, semantic search always returns the entire set of documents that you are searching among. For example, typing `waste management` in the search box in the home page yields this page, with over 10,000 documents (so essentially the entire database): https://sdg-innovation-commons.org/search/all?search=waste%20management.
 
 * Long search strings (over one sentence) can result in long processing times (minutes), and even in the semantic search engine returning no results. If this happens, try shortening the search string.
 
@@ -18,17 +20,10 @@ Under the hood, a Large Language Model (LLM) scores the documents in the databas
 
 # Textual search
 
-**As of 2025-02-04 textual search is temporarily not implemented in the SDG Commons itself. However, the legacy Accelerator Labs platforms, which interact with the same database, do have textual search**.
+Textual search is a regular search that returns the documents that contain the exact words in the search term. The SDG Commons switches to textual search whenever you search within a pre-filtered subsets of notes. For example, navigate to `What we test` and select the tab `Experiments`, then open the filters and, from the methods, select `Behavioral insights` and `Behavioral science`. Type `waste management` in the search box, then click on the `Search` button to yield this page: https://sdg-innovation-commons.org/test/experiment?search=waste+management&methods=450, which only has 19 hits.
 
-A  regular search that returns the documents that contain the exact words in the search term. 
+Choosing the `Experiments` tab *after* searching for `waste management`, like we did above, yields, instead 307 results, so all of the experiments, ranked by semantic proximity to the search term: https://sdg-innovation-commons.org/search/experiment?search=waste+management&page=1
 
-* Access textual search from the main menu at the top of the window:
-
-     * Solutions => `What we see`
-     * Experiments and action plans => `What we test`
-     * Blogs, publications, news, press releases about the Accelerator Labs from UNDP's websites => `What we learn`
-
-* A textual search for solutions only has URLs that look like this: `https://sdg-innovation-commons.org/see?search=machines+for+agriculture`
 
 # Adding search results to a board
 
