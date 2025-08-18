@@ -22,7 +22,10 @@ Semantic search is the default search methods of the SDG Commons. Under the hood
 
 Textual search is a regular search that returns the documents that contain the exact words in the search term. The SDG Commons switches to textual search whenever you search within a pre-filtered subsets of notes. For example, navigate to `What we test` and select the tab `Experiments`, then open the filters and, from the methods, select `Behavioral insights` and `Behavioral science`. Type `waste management` in the search box, then click on the `Search` button to yield this page: https://sdg-innovation-commons.org/test/experiment?search=waste+management&methods=450, which only has 19 hits.
 
-Choosing the `Experiments` tab *after* searching for `waste management`, like we did above, yields, instead 307 results, so all of the experiments, ranked by semantic proximity to the search term: https://sdg-innovation-commons.org/search/experiment?search=waste+management&page=1
+Choosing the `Experiments` tab *after* searching for `waste management`, like we did above, yields instead 307 results (all of the experiments), ranked by semantic proximity to the search term: https://sdg-innovation-commons.org/search/experiment?search=waste+management&page=1. Notice that, in this case, filters will not be available, except the one for countries. So:
+
+* Search, then filter by note type: **semantic search**.
+* Search while using filters: **textual search**.
 
 
 # Adding search results to a board
