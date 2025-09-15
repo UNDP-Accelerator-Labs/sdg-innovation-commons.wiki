@@ -4,7 +4,7 @@ The SDG Commons uses two different search methods.
 
 # Semantic search
 
-Semantic search is the default search methods of the SDG Commons. Under the hood, a Large Language Model (LLM) scores the documents in the database based on how close they are to the search term, even if they do not contain the words actually used in the search term itself. For example, if your search term is `machines for agriculture`, the SDG Commons could return documents that contain the words "farming tech", even if they do not have the words "machine" and "agriculture" in them. 
+Semantic search is the default search methods of the SDG Commons. Under the hood, a Large Language Model (LLM) scores the documents in the database based on how close they are to the search term, even if they do not contain the words actually used in the search term itself. For example, if your search term is `machines for agriculture`, the SDG Commons could return documents that contain the words "farming tech", even if they do not have the words "machine" and "agriculture" in them. The particular model used is Llama 3.1.
 
 * Access semantic search from the home tab, like this: `https://sdg-innovation-commons.org/search/all?search=machines+for+agriculture`. 
 
