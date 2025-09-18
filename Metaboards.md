@@ -46,7 +46,7 @@ Given the lack of a dedicated interface, the only way to add metaboards to the S
 1. Before creating a new metaboard, ask for access to the repository as a contributor and create a new branch. 
 2. Add a new Typescript file that will host the content of the metaboard. The easiest way is to duplicate and rename an existing file. They are found in the directory `app/lib/data/collection/tempData`.
 3. Update `app/lib/data/collection/index.ts`. If your metaboard file is called `my_metaboard.ts`, then add to the `index.ts` the following line:
-```
+```javascript
 import { collection as myMetaboard } from './my_metaboard';
 ```
 4. Add an image that will represent your metaboard, as an SVG file. It should be placed in the `public/images` folder, and called in the `mainImage`field from the Typescript file. 
