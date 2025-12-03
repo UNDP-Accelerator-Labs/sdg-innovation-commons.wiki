@@ -7,9 +7,9 @@ It is not an academic database, nor a platform for finalized, peer-reviewed know
 
 ## What kind of content can I find in the SDG Commons?
 
-- Solutions: community-developed innovations with short descriptions.
-- Experiments: tested hypotheses with learning questions, implementation tactics, and partner information.
-- Action Plans: structured challenges tackled by Labs with methodologies and post-hoc reflections.
-- Blogs: first-person narratives, learnings, and stories from the field.
-- Publications: playbooks, reports, and other synthesis documents.
-- Curated boards: thematic collections, including “Next Practices” around frontier topics like circular economy or digital inclusion.
+- **Solutions:** community-developed innovations with short descriptions.
+- **Experiments:** tested hypotheses with learning questions, implementation tactics, and partner information.
+- **Action Plans:** structured challenges tackled by Labs with methodologies and post-hoc reflections.
+- **Blogs:** first-person narratives, learnings, and stories from the field.
+- **Publications:** playbooks, reports, and other synthesis documents.
+- **Curated boards:** thematic collections, including “Next Practices” around frontier topics like circular economy or digital inclusion.
