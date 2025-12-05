@@ -35,3 +35,61 @@ The results of a search can be added to a board.
 * To add a **single note** to a board, click on the `Add to board` button on the note. A pop-window opens. Start typing the name of the board you want to contribute to, then select the board as appropriate, then click on the `Add to board` button. If you type something that does not correspond to the title of any board, a new board with the title you typed will be created, and the note added to it, when you click on the `Add to board` button.
 
 * To add **an entire page of search results** to a board, click on the `Options` button next to the search text box, then select `Add all to board`.
+
+
+# Search Analytics and Tracking
+
+The SDG Commons tracks search queries to improve the platform and understand how users discover content. This analytics system helps us make the platform more useful and relevant to the community's needs.
+
+## What We Track
+
+When you perform a search, the following information is recorded:
+
+* **Search query**: The exact terms you searched for
+* **Platform/context**: Where you searched (all content, solutions only, experiments, etc.)
+* **Search type**: Whether it was a semantic search or textual search
+* **Results count**: How many documents matched your search
+* **Timestamp**: When the search was performed
+* **Filters applied**: Any filters you used (country, methods, etc.)
+* **Search page URL**: The full URL of your search for context
+
+For logged-in users, we also associate searches with your user account to provide personalized insights and improve recommendations.
+
+## How Search Data is Used
+
+Search analytics help us:
+
+1. **Understand trending topics**: Identify which SDG-related topics and themes are most frequently searched by the community
+2. **Improve search functionality**: Discover which searches return too many or too few results, helping us refine the search algorithms
+3. **Content gap analysis**: Identify areas where users are searching but finding limited content, guiding future content curation priorities
+4. **Platform optimization**: Track search patterns across different platforms (Solutions, Experiments, Action Plans) to improve navigation and filtering
+5. **User experience**: Analyze common search paths to streamline the user journey
+
+## Search Insights for Administrators
+
+Platform administrators have access to a comprehensive search analytics dashboard that shows:
+
+* **Top search terms**: Most frequently searched queries across the platform
+* **Search trends over time**: How search patterns change and evolve
+* **Platform-specific searches**: Which types of content users search for most
+* **Zero-result searches**: Queries that didn't return relevant results, highlighting potential content gaps
+* **Visual word clouds**: Interactive visualizations of search term frequency and relationships
+
+These insights are used solely for improving the SDG Commons and are not shared with third parties.
+
+## Privacy and Data Protection
+
+* Search queries are stored securely and used only for platform improvement
+* Individual search histories are protected and only accessible to you and platform administrators
+* Anonymous search data (without user identification) may be aggregated for reporting purposes
+* You can search without logging in, in which case searches are recorded anonymously
+
+## Search Performance Monitoring
+
+The analytics system also helps us maintain platform performance by:
+
+* Identifying slow or problematic searches that need optimization
+* Tracking search response times across different query types
+* Monitoring system health and capacity for semantic search operations
+
+This continuous monitoring ensures that the search functionality remains fast and reliable as the database grows.
