@@ -1,6 +1,6 @@
-<img alt="Screenshot of the SDG Commons home page" src="https://github.com/user-attachments/assets/d067366f-989f-4373-b3dd-7c0c9a8687b3" />
-
 # The SDG Commons: an Open Archive on Sustainable Development Practice
+
+<img alt="Screenshot of the SDG Commons home page" src="https://github.com/user-attachments/assets/d067366f-989f-4373-b3dd-7c0c9a8687b3" />
 
 We are releasing over 12K documents of raw notes and reflections produced by the UNDP Accelerator Labs Network between 2019 and 2025.
 
