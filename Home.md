@@ -1,4 +1,4 @@
-<img width="1512" height="945" alt="Screenshot of the SDG Commons home page" src="https://github.com/user-attachments/assets/d067366f-989f-4373-b3dd-7c0c9a8687b3" />
+<img alt="Screenshot of the SDG Commons home page" src="https://github.com/user-attachments/assets/d067366f-989f-4373-b3dd-7c0c9a8687b3" />
 
 # The SDG Commons: an Open Archive on Sustainable Development Practice
 
