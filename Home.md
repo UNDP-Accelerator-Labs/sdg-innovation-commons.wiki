@@ -2,7 +2,7 @@
 
 <img alt="Screenshot of the SDG Commons home page" src="https://github.com/user-attachments/assets/d067366f-989f-4373-b3dd-7c0c9a8687b3" />
 
-We are releasing over 12K documents of raw notes and reflections produced by the UNDP Accelerator Labs Network between 2019 and 2025.
+The SDG Commons is an archive of over 12K raw notes and reflections produced by the UNDP Accelerator Labs Network between 2019 and 2025.
 
 It is also a multiuser platform developed by the [UNDP Accelerator Labs](https://acceleratorlabs.undp.org) to store and organize the documentation on their work: grassroots innovations, or "solutions"; experiments; and action learning plans. In addition the Commons stores blog posts, publications, press releases etc. about the Accelerator Labs from UNDP websites. 
 
