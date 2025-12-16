@@ -8,7 +8,7 @@ It is also a multiuser platform developed by the [UNDP Accelerator Labs](https:/
 
 The SDG Commons is open for use by anyone, inside or outside UNDP. If you want an account, request one here: https://sdg-innovation-commons.org/#contact.
 
-## The content
+# The content
 
 The content is separated into three main categories: 
 - what we see
@@ -21,7 +21,7 @@ The content is separated into three main categories:
 
 *What we learn* is a compilation of all the official UNDP knowledge products published by the Accelerator Labs Network. This mainly includes blog posts and reports. The data are unstructured and are not annotated.
 
-## The platform
+# The platform
 
 The architecture of the platform is illustrated in the figure below.
 
