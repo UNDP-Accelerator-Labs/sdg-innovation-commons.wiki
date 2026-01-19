@@ -14,9 +14,8 @@ We have further compiled and curated the data of the SDG Commons into several th
 - toolkits include:
   - a toolkit for [Digital Financial Inclusion](https://undp-accelerator-labs.github.io/Financial-inclusion-toolkit/)
   - a toolkit for creating [National Innovation Ecosystems](https://nie.sdg-innovation-commons.org/)
-  - a toolkit for [Innovation for UNDP Signature Solutions](https://undp-accelerator-labs.github.io/Innovation-Toolkit-for-UNDP-Signature-
+  - a toolkit for [Innovation for UNDP Signature Solutions](https://undp-accelerator-labs.github.io/Innovation-Toolkit-for-UNDP-Signature-Solutions/)
   - a toolkit for the [Purple Boots Initiative](https://undp-accelerator-labs.github.io/Purple-Boot-initiative/1.%20Qu%C3%A9%20es%20Botas%20Violeta.html)
-Solutions/#)](https://undp-accelerator-labs.github.io/Innovation-Toolkit-for-UNDP-Signature-Solutions/)
 - datasets include:
   - *What we See* for [air quality](https://github.com/UNDP-Accelerator-Labs/AirQualitySolutions)
   - *What we See* for [urban cooling](https://github.com/UNDP-Accelerator-Labs/CoolingSolutions)
