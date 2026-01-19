@@ -2,7 +2,8 @@
 ***
 The SDG Commons is the backbone of a variety of analytics products. Leveraging its different APIs, we have developed:
 - a [Network of Ecosystems](https://undp-accelerator-labs.github.io/Network_of_Ecosystems/) graph showing the partnerships established for *What we Test*;
-- an [Action Learning browser](https://map.sdg-innovation-commons.org/), that shows how the work of the labs connects different SDGs in a systemic way;
+- an [Action Learning Browser](https://map.sdg-innovation-commons.org/) that shows how *What we Test* connects different SDGs in a systemic way;
+- a [Thematic Browser](https://undp-accelerator-labs.github.io/ALP-map/learningplans/themes/) that shows the thematic areas of *What we Test*;
 - a [Radar Chart](https://undp-accelerator-labs.github.io/timbuktoo-hub-solutions/visualization/) of *What we See* on the African continent to support the UNDP Timbuktoo initiative; and
 - a curated [Map](https://data-innovation.sdg-innovation-commons.org/) of the AI-related activities from *What we Test* and *What we Learn*.
 
