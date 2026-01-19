@@ -12,14 +12,14 @@ We have also developed a number of more experimental interfaces to navigate the 
 
 We have further compiled and curated the data of the SDG Commons into several thematic toolkits and datasets:
 - toolkits include:
- - a toolkit for [Digital Financial Inclusion](https://undp-accelerator-labs.github.io/Financial-inclusion-toolkit/)
- - a toolkit for creating [National Innovation Ecosystems](https://nie.sdg-innovation-commons.org/)
- - a toolkit for [Innovation for UNDP Signature Solutions](https://undp-accelerator-labs.github.io/Innovation-Toolkit-for-UNDP-Signature-
- - a toolkit for the [Purple Boots Initiative](https://undp-accelerator-labs.github.io/Purple-Boot-initiative/1.%20Qu%C3%A9%20es%20Botas%20Violeta.html)
+  - a toolkit for [Digital Financial Inclusion](https://undp-accelerator-labs.github.io/Financial-inclusion-toolkit/)
+  - a toolkit for creating [National Innovation Ecosystems](https://nie.sdg-innovation-commons.org/)
+  - a toolkit for [Innovation for UNDP Signature Solutions](https://undp-accelerator-labs.github.io/Innovation-Toolkit-for-UNDP-Signature-
+  - a toolkit for the [Purple Boots Initiative](https://undp-accelerator-labs.github.io/Purple-Boot-initiative/1.%20Qu%C3%A9%20es%20Botas%20Violeta.html)
 Solutions/#)](https://undp-accelerator-labs.github.io/Innovation-Toolkit-for-UNDP-Signature-Solutions/)
 - datasets include:
- - *What we See* for [air quality](https://github.com/UNDP-Accelerator-Labs/AirQualitySolutions)
- - *What we See* for [urban cooling](https://github.com/UNDP-Accelerator-Labs/CoolingSolutions)
- - *What we See* for [water](https://github.com/UNDP-Accelerator-Labs/WaterSolutions)
+  - *What we See* for [air quality](https://github.com/UNDP-Accelerator-Labs/AirQualitySolutions)
+  - *What we See* for [urban cooling](https://github.com/UNDP-Accelerator-Labs/CoolingSolutions)
+  - *What we See* for [water](https://github.com/UNDP-Accelerator-Labs/WaterSolutions)
 
 Finally, for archival purposes, we have created a [wiki-like markdown version of the SDG Commons](https://undp-accelerator-labs.github.io/sdg-innovation-commons/registries/). Feel free request access and contribute [here](https://github.com/UNDP-Accelerator-Labs/sdg-innovation-commons/tree/gh-pages).
