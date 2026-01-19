@@ -1,3 +1,5 @@
+
+***
 The SDG Commons is the backbone of a variety of analytics products. Leveraging its different APIs, we have developed:
 - a [Network of Ecosystems](https://undp-accelerator-labs.github.io/Network_of_Ecosystems/) graph showing the partnerships established for *What we Test*;
 - an [Action Learning browser](https://map.sdg-innovation-commons.org/), that shows how the work of the labs connects different SDGs in a systemic way;
@@ -16,8 +18,8 @@ We have further compiled and curated the data of the SDG Commons into several th
 -> a toolkit for the [Purple Boots Initiative](https://undp-accelerator-labs.github.io/Purple-Boot-initiative/1.%20Qu%C3%A9%20es%20Botas%20Violeta.html)
 Solutions/#)](https://undp-accelerator-labs.github.io/Innovation-Toolkit-for-UNDP-Signature-Solutions/)
 - datasets include:
--> *What we See* for [air quality](https://github.com/UNDP-Accelerator-Labs/AirQualitySolutions)
--> *What we See* for [urban cooling](https://github.com/UNDP-Accelerator-Labs/CoolingSolutions)
--> *What we See* for [water](https://github.com/UNDP-Accelerator-Labs/WaterSolutions)
+-- *What we See* for [air quality](https://github.com/UNDP-Accelerator-Labs/AirQualitySolutions)
+-- *What we See* for [urban cooling](https://github.com/UNDP-Accelerator-Labs/CoolingSolutions)
+-- *What we See* for [water](https://github.com/UNDP-Accelerator-Labs/WaterSolutions)
 
 Finally, for archival purposes, we have created a [wiki-like markdown version of the SDG Commons](https://undp-accelerator-labs.github.io/sdg-innovation-commons/registries/). Feel free request access and contribute [here](https://github.com/UNDP-Accelerator-Labs/sdg-innovation-commons/tree/gh-pages).
